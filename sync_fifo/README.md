@@ -25,22 +25,23 @@ The FIFO operates in a **single clock domain**, ensuring reliable and predictabl
 ---
 
 ## 📁 Project Structure
+```text
 FIFO/
-- ├── async_fifo/
-- ├── sync_fifo/
-- │ ├── synth/
-- │ │ ├── actual_dc_shell_out.png
-- │ │ ├── netlist.v
-- │ │ ├── partial_zoomed_view.png
-- │ │ └── top_module_synth.png
-- │ ├── waveforms/
-- │ │ ├── waveform_part1.png
-- │ │ ├── waveform_part2.png
-- │ │ └── waveform_part3.png
-- │ ├── lint_report.txt
-- │ ├── sync_fifo_rtl.v
-- │ └── sync_fifo_tb.v
-
+├── async_fifo/
+├── sync_fifo/
+│   ├── synth/
+│   │   ├── actual_dc_shell_out.png
+│   │   ├── netlist.v
+│   │   ├── partial_zoomed_view.png
+│   │   └── top_module_synth.png
+│   ├── waveforms/
+│   │   ├── waveform_part1.png
+│   │   ├── waveform_part2.png
+│   │   └── waveform_part3.png
+│   ├── lint_report.txt
+│   ├── sync_fifo_rtl.v
+│   └── sync_fifo_tb.v
+```
 ---
 
 ## 🔍 Design Details
@@ -57,10 +58,10 @@ FIFO/
 
 ## 🧪 Simulation Results
 
-### Waveform Analysis
-![Waveform Part 1](sync_fifo/waveforms/waveform_part1.png)  
-![Waveform Part 2](sync_fifo/waveforms/waveform_part2.png)  
-![Waveform Part 3](sync_fifo/waveforms/waveform_part3.png)  
+### Wavefor
+![Waveform Part 1](waveforms/waveform_part1.png)  
+![Waveform Part 2](waveforms/waveform_part2.png)  
+![Waveform Part 3](waveforms/waveform_part3.png)  
 
 ---
 
@@ -73,13 +74,13 @@ Results are available in:lint_report.txt
 ## ⚡ Synthesis
 
 ### Design Compiler Output
-![DC Shell Output](sync_fifo/synth/actual_dc_shell_out.png)
+![DC Shell Output](synth/actual_dc_shell_out.png)
 
 ### Synthesized Netlist View
-![Top Module Synthesis](sync_fifo/synth/top_module_synth.png)
+![Top Module Synthesis](synth/top_module_synth.png)
 
 ### Detailed View
-![Zoomed View](sync_fifo/synth/partial_zoomed_view.png)
+![Zoomed View](synth/partial_zoomed_view.png)
 
 - Synthesized using **Synopsys Design Compiler**
 - Generated **gate-level netlist (`netlist.v`)**
