@@ -1,0 +1,70 @@
+ -----------------------------------------------------------------------------
+  Report Summary
+  -----------------------------------------------------------------------------
+  Product Info
+    Name    : VC Static Master Shell
+    Version : X-2025.06 -- May 29, 2025
+
+  Report Info
+    Created : Mar 21, 2026  13:00:45
+
+    TopLevelModule: async_fifo
+
+  -----------------------------------------------------------------------------
+  Management Summary
+  -----------------------------------------------------------------------------
+  Stage             Family      Fatals    Errors  Warnings     Infos
+  -----             --------  --------  --------  --------  --------
+  LANGUAGE_CHECK    CODING           0         0         0         1
+  STRUCTURAL_CHECK  CODING           0         0         0         2
+  -----             --------  --------  --------  --------  --------
+  Total                              0         0         0         3
+
+
+  -----------------------------------------------------------------------------
+  Tree Summary
+  -----------------------------------------------------------------------------
+  Severity  Stage             Tag                  Count
+  --------  -----             -------------------  -----
+  info      LANGUAGE_CHECK    ReportPortInfo-ML        1
+  info      STRUCTURAL_CHECK  RegInputOutput-ML        2
+  --------  -----             -------------------  -----
+  Total                                                3
+
+
+
+  -----------------------------------------------------------------------------
+  RegInputOutput-ML  (2 infos/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:1
+  Goal                : lint_rtl
+  FileName            : ../rtl/../rtl/writer.v
+  LineNumber          : 29
+  Statement           : assign wr_ptr_next      = wr_ptr + (wr_en && !full_reg);
+  Signal              : wr_en
+  Module              : async_fifo
+  DesignObjHierarchy  : async_fifo
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:2
+  Goal                : lint_rtl
+  FileName            : ../rtl/../rtl/reader.v
+  LineNumber          : 29
+  Statement           : assign rd_ptr_next      = rd_ptr + (rd_en && !empty_reg);
+  Signal              : rd_en
+  Module              : async_fifo
+  DesignObjHierarchy  : async_fifo
+
+  -----------------------------------------------------------------------------
+  ReportPortInfo-ML  (1 info/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : ReportPortInfo-ML
+  Description   : Port Information for top design unit has been generated. For details see report ReportPortInfo.rpt
+  Violation     : Lint:3
+  Goal          : lint_rtl
+  FileName      : /home2/WBRN30/BReddyHR/fifo/async_fifo/sim/vcst_rtdb/.internal/spyglass/vc_lint0/async_fifo/VC_GOAL0/spyglass_reports/morelint/ReportPortInfo
+  LineNumber    : 1
+  Statement     : #     Comment          : Report Top Level Module Port Info
